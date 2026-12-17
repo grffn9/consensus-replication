@@ -1,0 +1,24 @@
+# Data collection
+aiohttp
+feedparser
+beautifulsoup4
+newspaper3k
+lxml_html_clean      # newspaper3k needs this with lxml 5.2+
+python-dotenv
+
+# Text processing
+pandas
+numpy
+spacy
+nltk
+
+# Topic modeling
+bertopic
+umap-learn
+hdbscan
+
+# Consensus
+sentence-transformers
+transformers
+torch
+scikit-learn
