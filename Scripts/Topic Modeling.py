@@ -24,6 +24,7 @@ from nltk.tokenize import sent_tokenize
 
 # Download the NLTK Punkt tokenizer (if not already present)
 nltk.download("punkt")
+nltk.download("punkt_tab")  # needed by sent_tokenize in NLTK 3.8.2+
 
 
 ### 1. Full Article Topic Modeling

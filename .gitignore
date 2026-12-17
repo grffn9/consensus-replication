@@ -1,49 +1,23 @@
-# Environment variables
+# Secrets
 .env
-.env.*
+!.env.example
 
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
 *.egg-info/
-.installed.cfg
-*.egg
-
-# Virtual environments
-venv/
+build/
+dist/
 .venv/
-env/
-.env/
-ENV/
+venv/
 
-# OS generated files
+# Editors and OS
+.idea/
+.vscode/
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 
-# Project data and state
-*.csv
+# Pipeline state and generated outputs
 newsapi_state.txt
-Datasets/
-data/raw/
-data/processed/
-data/state/
+bertopic_full_model
+Datasets/topic_modeling_results.csv
